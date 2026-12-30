@@ -6,7 +6,7 @@
 
 I matched 3,000 vehicle states to 12,000 wing force samples. Each body-axis force must be interpreted at the recorded attitude before comparing it with world-frame motion.
 
-[Technical study, portfolio pages 15–17](study.pdf) · [Manual flight and wing forces](flight.csv)
+[Portfolio pages 27–31](https://javidgaffar.com/Javid-Gaffar-Engineering-Portfolio.pdf#page=27) · [Standalone study](study.pdf) · [Manual flight and wing forces](flight.csv)
 
 ![Dragonfly MSc | Flight dynamics and wing loading](assets/technical/dragonfly.png)
 
