@@ -1,4 +1,8 @@
-# Dragonfly MSc | Flight dynamics and wing loading
+# Simulation and control system development for a dragonfly-inspired UAV
+
+<!-- navigation -->
+[Interactive case study](https://javidgaffar.com/#dragonfly) · [Full portfolio PDF](https://javidgaffar.com/Javid-Gaffar-Engineering-Portfolio.pdf) · [All eight projects](https://github.com/javidgaffar)
+<!-- /navigation -->
 
 I matched 3,000 vehicle states to 12,000 wing force samples. Each body-axis force must be interpreted at the recorded attitude before comparing it with world-frame motion.
 
